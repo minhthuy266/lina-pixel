@@ -1,0 +1,5 @@
+{
+  "name": "PixelLife: Year in Pixels & Mood Tracker",
+  "description": "A comprehensive mood and activity tracker inspired by Daylio. Visualize your entire year in a color-coded pixel grid, track daily activities, and receive AI-powered emotional insights using Gemini.",
+  "requestFramePermissions": []
+}
